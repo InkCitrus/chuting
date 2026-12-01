@@ -24,6 +24,6 @@
   },
   "devDependencies": {
     "fake-indexeddb": "^6.2.7",
-    "wrangler": "^4.158.0"
+    "wrangler": "^4.169.0"
   }
 }
