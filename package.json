@@ -23,7 +23,7 @@
     "qrcode": "^1.5.4"
   },
   "devDependencies": {
-    "fake-indexeddb": "^6.2.7",
+    "fake-indexeddb": "^6.2.8",
     "wrangler": "^4.158.0"
   }
 }
