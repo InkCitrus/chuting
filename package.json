@@ -19,7 +19,7 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@neteasecloudmusicapienhanced/api": "4.41.1",
+    "@neteasecloudmusicapienhanced/api": "4.42.0",
     "qrcode": "^1.5.4"
   },
   "devDependencies": {
